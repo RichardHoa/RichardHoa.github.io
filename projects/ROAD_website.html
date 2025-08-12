@@ -5,10 +5,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project | ROAD Education</title>
     <link rel="icon" href="../favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="../index.css" />
+    <link rel="preload" href="../assets/fonts/Chubbo-Variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/index.css" />
+    <script src="../assets/js/site.js"></script>
   </head>
   <body>
-    <main>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="../index.html">About</a></li>
+                <li><a href="../work.html">Work</a></li>
+                <li><a href="../writing.html">Writing</a></li>
+                <li><a href="../mindmap.html">Mindmap</a></li>
+            </ul>
+            <div class="site-controls" hidden>
+                <button type="button" data-action="color-mode">Colors: System</button>
+            </div>
+        </nav>
+    </header>
+    <main id="content">
       <h1>ROAD Education project</h1>
 
       <h2>Introduction</h2>
@@ -21,6 +37,14 @@
           rel="no-referrer noopener"
           >road.edu.vn</a
         >.
+      </p>
+
+      <h2>NOTE</h2>
+      <p>
+        Right now the website has been transferred to wordpress.org since the
+        team no longer needs an advanced website. The current state of the
+        website has been edited by the team independently of me, the website you
+        visit right now is no longer the work of mine
       </p>
 
       <h2>Technology</h2>
@@ -40,7 +64,7 @@
         Vietnam, except the area near Hanoi capital.
       </p>
       <img
-        src="/public/images/road-to-uni.jpeg"
+        src="/public/images/road-to-uni.webp" width="2828" height="2376"
         alt="Demonstration of Road to Uni feature"
       />
       <h3>STEM (depreciated)</h3>
@@ -63,7 +87,7 @@
         quickly find their desired files
       </p>
 
-      <img src="/public/images/stem.png" alt="Demonstration of STEM feature" />
+      <img src="/public/images/stem.webp" width="2838" height="3938" alt="Demonstration of STEM feature" />
 
       <h2>Technical Enhancements</h2>
       <p>
@@ -139,12 +163,16 @@
           the Web Content Accessibility Guidelines (WCAG) 2.2.
         </li>
       </ul>
-
-      <h2>NOTE</h2>
-      <p>
-        Right now the website has been transferred to wordpress.org since the
-        team no longer need advanced website
-      </p>
     </main>
+    <footer class="site-footer">
+        <h2 class="muted">Find me elsewhere</h2>
+        <ul>
+            <li><a href="https://www.facebook.com/thaihoa.05" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://github.com/RichardHoa" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/thaihoa2291" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/thaioi1807/" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://thaihoa.substack.com/" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Substack</a></li>
+        </ul>
+    </footer>
   </body>
 </html>

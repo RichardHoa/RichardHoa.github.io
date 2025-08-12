@@ -1,0 +1,550 @@
+@layer base, layout, components;
+
+@layer base {
+  @font-face {
+    font-family: "Chubbo";
+    src: url("../fonts/Chubbo-Variable.woff2") format("woff2");
+    font-weight: 200 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Chubbo";
+    src: url("../fonts/Chubbo-Italic.woff2") format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Trench Slab";
+    src: url("../fonts/TrenchSlab-Variable.woff2") format("woff2");
+    font-weight: 300 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "UVN May Chu P12";
+    src: url("../fonts/UVN%20May%20Chu%20P12%20Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  :root {
+    color-scheme: light dark;
+
+    /* 60% neutral, 30% purple tint, 10% accent. */
+    --page: light-dark(#fbf8ff, #19031b);
+    --ink: light-dark(#19031b, #ffffff);
+    --accent: #c77dff;
+    --on-accent: #19031b;
+    --highlight: color-mix(in srgb, var(--accent) 50%, white);
+    /* The accent itself is only 2.5:1 on the light page, too faint for text. */
+    --accent-text: light-dark(#7b2cbf, #c77dff);
+    --surface: color-mix(in srgb, var(--accent) 15%, var(--page));
+    --line: color-mix(in srgb, var(--accent) 35%, var(--page));
+    --muted: color-mix(in srgb, var(--ink) 70%, var(--page));
+
+    /* 8px steps, in rem so spacing grows with the reader's browser font size. */
+    --space-1: 0.5rem;
+    --space-2: 1rem;
+    --space-3: 1.5rem;
+    --space-4: 2rem;
+    --space-6: 3rem;
+
+    /* 1.125 ratio: the desktop scale would overflow a phone. */
+    --size-small: 0.875rem;
+    --size-h6: 1.125rem;
+    --size-h3: 1.602rem;
+    --size-h2: 1.802rem;
+    --size-h1: 2.027rem;
+
+    --radius: 0.3rem;
+    --content-width: 800px;
+  }
+
+  /* Major Third: 1.25 ratio. */
+  @media (min-width: 640px) {
+    :root {
+      --size-h6: 1.25rem;
+      --size-h3: 2.441rem;
+      --size-h2: 3.052rem;
+      --size-h1: 3.815rem;
+    }
+  }
+
+  :root[data-color-mode="light"] {
+    color-scheme: light;
+  }
+
+  :root[data-color-mode="dark"] {
+    color-scheme: dark;
+  }
+
+  html {
+    font-family: "Chubbo", system-ui, sans-serif;
+    line-height: 1.5;
+    background-color: var(--page);
+    color: var(--ink);
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    min-block-size: 100dvh;
+    margin: 0;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: "Trench Slab", "Chubbo", system-ui, sans-serif;
+  }
+
+  h1 {
+    font-size: var(--size-h1);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+
+  :lang(vi) {
+    font-family: "UVN May Chu P12", "Chubbo", system-ui, sans-serif;
+  }
+
+  h1 abbr {
+    text-decoration: none;
+  }
+
+  h2 {
+    font-size: var(--size-h2);
+    font-weight: 400;
+    letter-spacing: -0.0175em;
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-size: var(--size-h3);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+
+  :where(h1, h2, h3, p, ul, ol, blockquote) {
+    margin: 0;
+  }
+
+  :where(ul, ol) {
+    padding-inline-start: var(--space-3);
+  }
+
+  :where(li + li) {
+    margin-block-start: var(--space-1);
+  }
+
+  /* Later rules win: elements, then heading-to-text, then subsections, then sections. */
+  :where(main, section, blockquote, main div) > :where(* + *) {
+    margin-block-start: var(--space-2);
+  }
+
+  :where(h1, h2, h3) + :where(*) {
+    margin-block-start: var(--space-1);
+  }
+
+  :where(main, section) > :where(* + h3) {
+    margin-block-start: var(--space-4);
+  }
+
+  :where(main, section) > :where(* + h2, * + section, section + *) {
+    margin-block-start: var(--space-6);
+  }
+
+  a {
+    color: var(--accent-text);
+  }
+
+  code {
+    font-family: inherit;
+    padding-inline: 0.25em;
+    background: var(--surface);
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-text);
+    outline-offset: 2px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer layout {
+  main,
+  .site-nav,
+  .site-footer {
+    padding-inline: max(var(--space-2), (100% - var(--content-width)) / 2);
+  }
+
+  main {
+    flex: 1;
+    padding-block: var(--space-6);
+  }
+
+  .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-1) var(--space-3);
+    padding-block: var(--space-2);
+    background: var(--surface);
+    border-block-end: 1px solid var(--line);
+  }
+
+  .site-nav ul,
+  .site-footer ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-2);
+    padding: 0;
+    list-style: none;
+  }
+
+  .site-nav li,
+  .site-footer li {
+    margin: 0;
+  }
+
+  .site-nav a {
+    color: inherit;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .site-nav a:hover {
+    text-decoration: underline;
+  }
+
+  .site-nav [aria-current="page"] {
+    color: var(--accent-text);
+    font-weight: 700;
+    text-decoration: underline 2px;
+    text-underline-offset: 0.5rem;
+  }
+
+  .site-footer {
+    padding-block: var(--space-4);
+    background: var(--surface);
+    border-block-start: 1px solid var(--line);
+  }
+
+  .site-footer h2 {
+    font-size: var(--size-h6);
+    font-weight: 400;
+    letter-spacing: -0.005em;
+    line-height: 1.4;
+  }
+}
+
+@layer components {
+  .skip-link {
+    position: absolute;
+    inset-inline-start: var(--space-1);
+    inset-block-start: -5rem;
+    padding: var(--space-1) var(--space-2);
+    background: var(--page);
+  }
+
+  .skip-link:focus {
+    inset-block-start: var(--space-1);
+  }
+
+  .site-controls button,
+  .piece-print button,
+  .mindmap-tools button {
+    font: inherit;
+    font-size: var(--size-small);
+    font-weight: 500;
+    padding: var(--space-1) var(--space-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--page);
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .highlight-link {
+    padding: 0.15em 0.6em;
+    border-radius: var(--radius);
+    background: var(--highlight);
+    color: var(--on-accent);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .highlight-link:hover {
+    background: var(--accent);
+  }
+
+  .muted {
+    color: var(--muted);
+  }
+
+  blockquote {
+    padding-inline-start: var(--space-3);
+    border-inline-start: 3px solid var(--accent);
+    line-height: 1.8;
+  }
+
+  .piece {
+    --content-width: 650px;
+    font-size: 1.1875rem;
+  }
+
+  .piece > p:not(.piece-meta) {
+    text-align: justify;
+    /* Without hyphenation, justified lines get wide gaps on a phone. */
+    hyphens: auto;
+  }
+
+  .piece-meta {
+    color: var(--muted);
+    font-size: var(--size-small);
+  }
+
+  .piece-address {
+    display: none;
+  }
+
+  .piece-photo {
+    margin-inline: 0;
+  }
+
+  .piece-photo img {
+    inline-size: auto;
+    max-block-size: 32rem;
+    margin-inline: auto;
+    border-radius: var(--radius);
+  }
+
+  .piece-photo figcaption {
+    margin-block-start: var(--space-1);
+    color: var(--muted);
+    font-size: var(--size-small);
+    text-align: center;
+  }
+
+  .pdf-page img {
+    inline-size: 100%;
+    max-block-size: none;
+    border: 1px solid var(--line);
+    border-radius: 0;
+  }
+
+  .photo-group {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: var(--space-2);
+    align-items: center;
+  }
+
+  .photo-group > .piece-photo {
+    margin-block: 0;
+  }
+
+  .citations {
+    font-size: var(--size-small);
+  }
+
+  .citations a {
+    overflow-wrap: anywhere;
+  }
+
+  .citations :target {
+    background: var(--surface);
+  }
+
+  /* Keeps the note numbers from stretching the line they sit on. */
+  sup {
+    line-height: 0;
+  }
+
+  .mindmap-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1);
+  }
+
+  .mindmap-tools > * {
+    margin: 0;
+  }
+
+  .mindmap-tools input {
+    font: inherit;
+    flex: 1 1 14rem;
+    min-inline-size: 0;
+    padding: var(--space-1);
+    border: 1px solid var(--muted);
+    border-radius: var(--radius);
+    background: var(--page);
+    color: inherit;
+  }
+
+  .mindmap-branch {
+    margin-block-start: var(--space-1);
+    padding-inline-start: var(--space-2);
+    border-inline-start: 1px solid var(--line);
+  }
+
+  .mindmap-tree > .mindmap-branch {
+    padding-inline-start: 0;
+    border: none;
+  }
+
+  .mindmap-item {
+    list-style: none;
+  }
+
+  .mindmap-tree summary {
+    cursor: pointer;
+  }
+
+  .mindmap-item:not(:has(> details))::before {
+    content: "•";
+    margin-inline-end: var(--space-1);
+    color: var(--muted);
+  }
+
+  .mindmap-title :is(p, ul, ol) {
+    display: inline;
+    margin: 0;
+    padding: 0;
+  }
+
+  .mindmap-title li {
+    display: inline;
+    margin: 0;
+  }
+
+  .mindmap-match > .mindmap-title,
+  .mindmap-match > details > summary .mindmap-title {
+    background: var(--highlight);
+    color: var(--on-accent);
+  }
+
+  .mindmap-match > .mindmap-title a,
+  .mindmap-match > details > summary .mindmap-title a {
+    color: inherit;
+  }
+
+  .mindmap-note {
+    margin-block: var(--space-1);
+    padding: var(--space-1) var(--space-2);
+    background: var(--surface);
+    border-inline-start: 2px solid var(--line);
+    font-size: var(--size-small);
+  }
+
+  .mindmap-note :is(p, ul, ol) + * {
+    margin-block-start: var(--space-1);
+  }
+
+  @page piece {
+    margin: 20mm 20mm 22mm;
+
+    @bottom-left {
+      content: "https://richardhoa.github.io";
+      font: 9pt sans-serif;
+    }
+
+    @bottom-right {
+      content: counter(page);
+      font: 9pt sans-serif;
+    }
+  }
+
+  @media print {
+    :root,
+    :root[data-color-mode] {
+      color-scheme: light;
+
+      --page: #fff;
+      --ink: #000;
+      --accent-text: #000;
+      --size-h1: 24pt;
+      --size-h2: 16pt;
+      --size-h3: 13pt;
+      --size-small: 9pt;
+    }
+
+    body:has(> .piece) > :not(.piece),
+    .piece-print,
+    .piece-pdf,
+    .note-back {
+      display: none;
+    }
+
+    /* Browsers break pages badly inside a flex container. */
+    body:has(> .piece) {
+      display: block;
+    }
+
+    .piece {
+      page: piece;
+      padding: 0;
+      font-size: 11pt;
+      orphans: 3;
+      widows: 3;
+    }
+
+    .piece-address {
+      display: block;
+      font-size: var(--size-small);
+    }
+
+    .piece :is(h1, h2, h3) {
+      break-after: avoid;
+    }
+
+    .piece-photo,
+    .citations li {
+      break-inside: avoid;
+    }
+
+    .piece-photo img {
+      max-block-size: 95mm;
+    }
+
+    .pdf-page img {
+      inline-size: auto;
+      max-block-size: 235mm;
+      border: 0;
+    }
+
+    .photo-group {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+}

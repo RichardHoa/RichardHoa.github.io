@@ -1,0 +1,40 @@
+title: The Unseen Footprint of Rice
+language: English
+date: 2025-11-01
+introduction: Paddy fields are beautiful, I grew up next to them. But there is something about them that nobody told me.
+---
+
+On a Sunday morning, in Tay Ninh of Viet Nam, I was riding a bike among the paddy fields around my home. The scenery here is beyond beautiful: the fresh air, the smell of rice, and how the winds cause the rice to move like a smoothing blanket. Take a look for yourself, you can see my shadow there!
+
+[photo: paddy-field.jpeg | A wide green paddy field under a blue sky, with the shadow of a person on a bike falling across the rice]
+
+My fascination with these green paddy fields may seem unusual, but it is truly a global phenomenon. According to the official state-owned news, paddy fields are recognized as peaceful landscapes,[1] celebrated not only within Vietnam but also admired internationally as a form of living art.[2] Visitors travel great distances just to immerse themselves in this mesmerizing scenery. And if you doubt my image is worth the journey, just take a look below.
+
+[photo: rice-terraces.png | Curving yellow and green rice terraces on a hillside, with a small thatched hut | Source: http://vietnam.travel]
+
+If this isn’t nature, then what is it, right? It wouldn’t be hard to see how the image of rice paddies is considered very natural and peaceful. These quiet beauty makes them one of the most recognizable images of rural Vietnam.
+
+At the same time, rice holds a central place in Vietnam. Vietnam ranks as the second largest rice exporter worldwide,[3] just behind India. The country has very favorable conditions for growing rice, as a result, rice cultivation has been an integral part of Vietnamese life for generations.
+
+Most of Vietnam’s most famous foods rely on rice as a main ingredient, from pho to banh mi to various other noodles. Out of the 20 foods recommended by Vietnam Airlines, a state-owned airline, only TWO do not use rice as an ingredient.[4] During Tet, the New Year’s Eve in Vietnam, rice-based dishes are an indispensable part. People offer rice cakes, sticky rice, and other rice dishes on altars to show respect to their ancestors. Rice is not only just a food in daily meals but also something that evolves to become a national cultural identity.
+
+But, if you look beyond the external beauty, there is a hidden cost that often goes unnoticed. In Hanoi, the burning of rice straw after harvest frequently causes pollution levels to spike beyond the national allowable limits.[5] A study from Thailand,[6] a neighboring rice-exporting country, found that rice straw burning can contribute 25-35% of seasonal PM2.5 pollution, though this is only seasonal as farmers burn straw at specific times of the year. Globally, rice cultivation contributes about 8-12% of annual methane emissions,[7] a greenhouse gas that severely exacerbates climate change.[8]
+
+Yet, most of us have never witnessed a protest, a call to action, or even read a newspaper article discussing the dangers posed by paddy fields. This is largely because the image of paddy fields is highly romanticized. Showing that this beauty is also a source of pollution could shatter the cherished image, potentially damaging an important cultural symbol. People may feel uncomfortable knowing that the traditions they take proud of is not entirely sustainable.
+
+This attitude toward paddy fields reveals how, even in modern times, nature is still commodified in two ways: as a raw material for production, providing food essential for life, and as scenery for consumption, something to be admired and enjoyed. This reflects a deep alienation from nature, a theme Raymond Williams explores in *Ideas of Nature*. We tend to separate ourselves from nature’s unpleasant realities, focusing instead on its beautiful or beneficial aspects. Such selective perception allows us to experience and consume nature in a pure way, with no worry or recognition of the pollution and environmental harm that are inseparable from such landscapes.
+
+This also shows how stories shape our perception of nature and environment, as William Cronon has pointed out in *A Place for Stories: Nature, History, and Narrative*. Humans are inherently drawn to stories, yet these stories often omit inconvenient facts. From childhood, I have been nurtured on the story of the peaceful paddy field, a story deeply ingrained in the collective mind. When knowing the environmental impact, I can hardly accept it for the first time, as doing so requires me to break the old story, a feeling quite painful, and to construct a new one. For people to be more aware and accepting of the pollution, there must be a new story, one that depicts humans as an integral part of nature, one that shows both the beautiful scenery and its inseparable pollution.
+
+Rice paddies in Vietnam embody both a cultural artifact and a prime example of alienation from nature. This article invites readers to be more critical about what popular culture counts as “green” or “natural.” What appears beautiful, peaceful, and traditional is not necessarily sustainable.
+
+## Notes
+
+[1] Bao Quang Ninh, http://baoquanginh.vn.
+[2] Rehahn Photographer, https://www.rehahnphotographer.com/vietnam-rice-fields/.
+[3] VnEconomy, https://en.vneconomy.vn/vietnam-outranked-thailand-as-the-worlds-second-largest-rice-exporter.htm.
+[4] Vietnam Airlines, https://www.vietnamairlines.com/sa/en/useful-information/travel-guide/vietnamese-national-dish.
+[5] Moi Truong Thu Do, https://moitruongthudo.vn/thong-tin/429/dot-rom-ra-gop-bao-nhieu-phan-vao-o-nhiem-khong-khi-o-ha-.
+[6] ScienceAsia, https://www.scienceasia.org/2007.33.n3/339.php.
+[7] Carbon Containment Lab, https://carboncontainmentlab.org/updates/posts/hidden-in-plain-sight-an-overview-of-rice-paddy-methane-mitigation.
+[8] Climate and Clean Air Coalition, https://www.ccacoalition.org/short-lived-climate-pollutants/methane.

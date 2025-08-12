@@ -1,20 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Project | Quang Cao Day</title>
     <link rel="icon" href="../favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="../index.css" />
+    <link rel="preload" href="../assets/fonts/Chubbo-Variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../assets/css/index.css" />
+    <script src="../assets/js/site.js"></script>
   </head>
+
   <body>
-    <main>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="../index.html">About</a></li>
+                <li><a href="../work.html">Work</a></li>
+                <li><a href="../writing.html">Writing</a></li>
+                <li><a href="../mindmap.html">Mindmap</a></li>
+            </ul>
+            <div class="site-controls" hidden>
+                <button type="button" data-action="color-mode">Colors: System</button>
+            </div>
+        </nav>
+    </header>
+    <main id="content">
       <h1>Quang Cao Day project</h1>
 
       <h2>Introduction</h2>
       <div>
         <p>
-          The AI powering this website is inspired by the historic Nữ Giới Chung
+          The AI powering this website is inspired by the historic <span lang="vi">Nữ Giới Chung</span>
           newspaper, first published in Vietnam around 1918. This pioneering
           publication was one of the first to focus on women’s issues,
           advocating for education, equality, and social reform. The AI adopts
@@ -32,10 +49,10 @@
         <p>
           you can visit the site through the link
           <a
-            href="https://quangcaoday.nghiencuuvietnam.com"
+            href="https://quang-cao-day.tools.digitizingvietnam.com/"
             target="_blank"
             rel="no-referrer noopener"
-            >quangcaoday.nghiencuuvietnam.com</a
+            >https://quang-cao-day.tools.digitizingvietnam.com/</a
           >.
         </p>
       </div>
@@ -50,15 +67,21 @@
 
       <h2>Website images</h2>
 
-      <img src="/public/images/quang-cao-day.png" alt="" />
-      <br />
-      <img src="/public/images/quangcaoday-1.png" alt="" />
-      <br />
-      <img src="/public/images/quangcaoday-2.png" alt="" />
-      <br />
-      <img src="/public/images/quangcaoday-3.png" alt="" />
-      <br />
-      <img src="/public/images/quangcaoday-4.png" alt="" />
+      <img src="/public/images/quang-cao-day.webp" width="1652" height="1590" alt="" />
+      <img src="/public/images/quangcaoday-1.webp" width="1867" height="1775" alt="" />
+      <img src="/public/images/quangcaoday-2.webp" width="1867" height="1433" alt="" />
+      <img src="/public/images/quangcaoday-3.webp" width="1652" height="1112" alt="" />
+      <img src="/public/images/quangcaoday-4.webp" width="1869" height="5715" alt="" />
     </main>
+    <footer class="site-footer">
+        <h2 class="muted">Find me elsewhere</h2>
+        <ul>
+            <li><a href="https://www.facebook.com/thaihoa.05" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://github.com/RichardHoa" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/thaihoa2291" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/thaioi1807/" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://thaihoa.substack.com/" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Substack</a></li>
+        </ul>
+    </footer>
   </body>
 </html>

@@ -1,0 +1,47 @@
+title: The Park Where No Leaves Fall
+language: English
+date: 2025-12-12
+introduction: I love running in Sala Park. Then one day I asked myself: where did all the leaves go?
+vietnamese: Đất Thủ Thiêm Của Sài Gòn Xưa;
+    Chung Tay Xây Dựng Và Bảo Vệ Môi Trường Sống Xanh Tại Khu Đô Thị Sala
+---
+
+Ho Chi Minh City’s Sala Park is often portrayed as a green sanctuary where runners, families, and couples can escape the turmoil of urban life. At first sight, it offers peace and fresh air, a contrast to the concrete jungle urban citizens are too familiar with. However, this peace is not natural; it is the result of constant, invisible labor. In this essay, I will show that Sala Park’s managed environments fit with the philosophical critique of environmentalist authors who warn us about selecting the parts of nature we like while ignoring the rest. I argue that Sala Park is a managed illusion of nature, promoting a selective ideal that rejects natural messiness and decay, ultimately separating humans from the living, unpredictable world we depend on.
+
+[photo: sala-park-at-night.jpeg | A clean, tree-lined road beside Sala Park at night, with two joggers, a passing car and trimmed hedges and grass | Figure 1. Night view of Sala Park showing the manicured landscape. Photo by author.]
+
+Sala Park has always been my ideal location for running. The route offers plenty of trees and fresh air, there is little traffic, and the convenience is unmatched, with retail chains like 7-Eleven and well-maintained public bathrooms nearby - a rarity in Ho Chi Minh City. Runners would not find any inconvenience for their run here. But during one of my long runs along this pristine route, the very perfection I find convenient began to feel weird. The street was crystal clear, with no garbage and, strangely, no leaves. Surrounded by trees, I realized the ground was entirely devoid of debris. Where did the leaves go? This absence of natural decay made me question the naturalness of the scene; there was no messiness, just a created convenience that felt kind of artificial.
+
+Sala Park was formerly a swamp rich with indigenous species like *Terminalia catappa* and *Cyperus papyrus*, plants that local people utilized to build boats and weave mats.[1] Today, those native plants and their corresponding ecology have been swapped out for identical Sala trees. This transformation illustrates a mindset that Coeckelbergh[2] explores in his essay. He argues that modern society often romanticizes nature, treating it as a mirror for our own feelings rather than seeing it as a dynamic living world. We retreat to nature to destress and escape the hectic world, but the focus remains centered on human emotions. We want to relax in fresh air and cool shade, but we are unwilling to do so in a place filled with worms, dirt, and other inconveniences of raw nature.
+
+Sarah Grant[3] describes a similar phenomenon as "bait-and-switch," where the appearance of nature is sold as a commodity. Grant describes how tourists in Da Lat opt for paved roads and jeeps to reach mountain peaks, purchasing the visual rewards without the physical struggle of hiking. Similarly, Sala Park functions as a sanitized backdrop, where all the debris and trees are tended regularly to maintain a pristine look,[4] mirroring Williams’s[5] observation that nature is commodified as either raw material for production or scenery for consumption. In our case the Sala Park is seen as a scenery for consumption; in Williams’s words, we “alienate” ourselves from nature.
+
+Such alienation is a result of a profound historical shift where humans moved from viewing nature with respect as a “God’s deputy” to a machine, an external object that we can modify. This embodies the “conqueror” mindset challenged by Leopold,[6] who observes that we behave like rulers regarding land merely as property. We believe ourselves to be knowledge creators, deciding what is proper and good for the environment based on our intelligence. Leopold argues that human-imagined expertise is completely unfounded; we do not know what is good and bad for the environment. This egoistic conqueror mindset will ultimately poison the land, destroying the very nature we depend upon.
+
+Our languages further engrain this worldview. Mynott[7] observes that the original Greek word for nature, "phusis," acted like a verb, describing a process of growing or becoming. Today, however, we use “nature” as a noun, a fixed object that stays still. We can see this shift materialized in Sala Park, where the trees are not allowed to grow freely but are sculpted into fixed shapes to serve as scenery umbrellas.
+
+This linguistic and physical reduction of nature to a static object legitimized its domination, a mindset that extends beyond a moral failing to have practical impacts on human society. Williams observes that “the idea of nature is the idea of man”; the words we use to exploit nature often derive from words we use to exploit other human beings (exploit, conquer, dominate, etc.). If we normalize exploitation of nature, we’ll also normalize the exploitation of other human beings. This is shown in our Sarimi Sala apartments, where the middle class (or rich) can enjoy the beautifully tended park, while the laborers, the workers who clean all the leaves and take care of other debris, likely cannot afford to live in these places and thus live in a concrete jungle and endure a toxic living environment.
+
+The persistence of such inequality suggests that theoretical critiques alone have their limitations. Although Coeckelbergh proposes that refining our language could improve our moral judgement, he acknowledges this is only a partial solution. Both he and Williams excel at diagnosing the problem, yet their proposed solutions have led to minimal practical change. Fifty-five years after Williams’s essay and nine years after Coeckelbergh’s, mainstream environmentalism still tends to “protect” nature as something separate from us. The enduring popularity of superficial “green” living spaces stands as proof that we have made little genuine progress.
+
+Ultimately, Sala Park is the physical manifestation of a flawed perspective of humans on non-humans. We have turned nature into a controlled commodity that serves our comfort but alienates us from the true ecological processes. We now enjoy nature as natural as the concrete building that we are living in, meaning it’s just man-made and artificial. This alienation is not simply a moral issue but has a practical impact on society. It seems we are leading to a society that is even more alienated, which means more disrupted society dynamics, more destruction of the environment, and ultimately the end of humanity.
+
+## Notes
+
+[1] “Đất Thủ Thiêm Của Sài Gòn Xưa,” VnExpress, May 13, 2018, https://vnexpress.net/dat-thu-thiem-cua-sai-gon-xua-3748644.html.
+[2] Mark Coeckelbergh, “Beyond ‘Nature’: Towards more Engaged and Care-full Ways of Relating to the Environment,” in *Routledge Handbook of Environmental Anthropology*, 2016, 105–15, https://doi.org/10.4324/9781315768946-9.
+[3] Sarah G. Grant, “Ecologies of Coffee Sustainability in the Central Highlands,” in *Literatures, Cultures, and the Environment*, 2024, 229–52, https://doi.org/10.1007/978-3-031-41184-7_10.
+[4] “Chung Tay Xây Dựng Và Bảo Vệ Môi Trường Sống Xanh Tại Khu Đô Thị Sala” [Joining Hands to Build and Protect a Green Living Environment in Sala Urban Area], Khu Do Thi Sala, September 10, 2025, accessed December 10, 2025, https://khudothisala.vn/en/chung-tay-xay-dung-va-bao-ve-moi-truong-song-xanh-tai-khu-do-thi-sala/.
+[5] Raymond Williams, “Ideas of Nature,” in *Problems in Materialism and Culture*, 1980.
+[6] Aldo Leopold, “The Land Ethic,” in *Island Press/Center for Resource Economics eBooks*, 2014, 108–21, https://doi.org/10.5822/978-1-61091-491-8_12.
+[7] Jeremy Mynott, “The Invention of Nature: Classical Conceptions,” in *The Story of Nature* (Yale University Press, 2024).
+
+## Bibliography
+
+- Coeckelbergh, Mark. “Beyond ‘Nature’: Towards more Engaged and Care-full Ways of Relating to the Environment.” In *Routledge Handbook of Environmental Anthropology*, 105–15, 2016. https://doi.org/10.4324/9781315768946-9.
+- Grant, Sarah G. “Ecologies of Coffee Sustainability in the Central Highlands.” In *Literatures, Cultures, and the Environment*, 229–52, 2024. https://doi.org/10.1007/978-3-031-41184-7_10.
+- Khu Do Thi Sala. “Chung Tay Xây Dựng Và Bảo Vệ Môi Trường Sống Xanh Tại Khu Đô Thị Sala” [Joining Hands to Build and Protect a Green Living Environment in Sala Urban Area]. September 10, 2025. Accessed December 10, 2025. https://khudothisala.vn/en/chung-tay-xay-dung-va-bao-ve-moi-truong-song-xanh-tai-khu-do-thi-sala/.
+- Leopold, Aldo. “The Land Ethic.” In *Island Press/Center for Resource Economics eBooks*, 108–21, 2014. https://doi.org/10.5822/978-1-61091-491-8_12.
+- Mynott, Jeremy. “The Invention of Nature: Classical Conceptions.” In *The Story of Nature*. Yale University Press, 2024.
+- VnExpress. “Đất Thủ Thiêm Của Sài Gòn Xưa.” May 13, 2018. https://vnexpress.net/dat-thu-thiem-cua-sai-gon-xua-3748644.html.
+- Williams, Raymond. “Ideas of Nature.” In *Problems in Materialism and Culture*, 1980.

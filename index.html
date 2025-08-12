@@ -1,164 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Richard Hoa personal project</title>
+    <title>Hoa's Personal Page</title>
     <link rel="icon" href="favicon.ico" type="image/x-icon" />
-    <link rel="stylesheet" href="index.css" />
-    <!-- <script src="index.js" defer></script> -->
-  </head>
+    <link rel="preload" href="assets/fonts/Chubbo-Variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/index.css" />
+    <script src="assets/js/site.js"></script>
+</head>
 
-  <body>
-    <main>
-      <section>
-        <h1>
-          Security-mindful <abbr title="mostly-frontend">full-stack</abbr> web
-          developer
-        </h1>
-        <h2>
-          <abbr title="or Dang Thai Hoa, if you prefer Vietnamese name"
-            >Richard Hoa</abbr
-          >
-        </h2>
+<body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html" aria-current="page">About</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="mindmap.html">Mindmap</a></li>
+            </ul>
+            <div class="site-controls" hidden>
+                <button type="button" data-action="color-mode">Colors: System</button>
+            </div>
+        </nav>
+    </header>
+    <main id="content">
+        <section>
+            <h1>
+                <abbr title="or Thai Hoa, if you prefer my formal vietnamese name"><span lang="vi">Thái Ổi</span> (Richard Hoa)</abbr>
+            </h1>
+            <p>A person with a simple website</p>
+            <p>
+                A person born in 2005, used to be a tech-bro. Now I care more about sustainablity and gender issues. I can do tech work
+            </p>
+            <h2>Cultural projects</h2>
+            <ul>
+                <li>
+                    <a href="https://cadao.richardhoa.io.vn/" target="_blank" referrerpolicy="no-referrer"
+                        rel="noopener noreferrer">Ca Dao (Vietnamese Folk Poetry)</a>
+                    - Search Ca Dao based on theme. Feeling stuck? Ca Dao may give you some wisdom!
+                </li>
+                <li>
+                    <a href="https://boi-kieu.tools.digitizingvietnam.com/" target="_blank" referrerpolicy="no-referrer"
+                        rel="noopener noreferrer"><span lang="vi">Bói Kiều</span> (Kieu fortune telling)</a> - Get some advice from <span lang="vi">Truyện Kiều</span>
+                </li>
+            </ul>
+            <p>Looking for my professional work?</p>
+            <p><a class="highlight-link" href="work.html">See what I can do for you</a></p>
+        </section>
+
+        <section aria-labelledby="writing">
+            <h2 id="writing">What I write</h2>
+            <p>
+                Essays that I write, various topics
+                <a href="writing.html">Read my writing</a>.
+            </p>
+        </section>
+
+        <section aria-labelledby="mindmap">
+            <h2 id="mindmap">What I'm learning</h2>
+            <p>
+                I keep one large mindmap of notes from my courses and reading, and update it now and then.
+                <a href="mindmap.html">Browse the mindmap</a>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Why is this website so simple?</h2>
+            <p>
+                Because it doesn't need to be more. It's fast, it works in every modern browser, and it's built to be
+                accessible to everyone.
+            </p>
+            <p>
+                It exists to showcase my projects, and it does just that. No framework, no Virtual DOM, no build step,
+                no Docker.
+            </p>
+            <p>But it works.</p>
+        </section>
+
+        <section>
+            <blockquote cite="https://justfuckinghtml.com">
+                <p>
+                    It's the kind of page that makes you want to weep tears of joy and
+                    throw your overpriced JavaScript framework out the window. It's the
+                    kind of page that makes you want to quit your job and become a
+                    full-time HTML evangelist. It's the kind of page that makes you want
+                    to start a cult dedicated to the worship of HTML. It's the kind of
+                    page that makes you want to write a love letter to HTML and send it
+                    to the HTML gods. It's the kind of page that makes you want to build
+                    a shrine to HTML in your living room and invite all your friends
+                    over for a candlelit HTML worship session. It's the kind of page
+                    that makes you want to start a YouTube channel dedicated to HTML
+                    tutorials and rants. It's the kind of page that makes you want to
+                    write a book about HTML and self-publish it on Amazon. It's the kind
+                    of page that makes you want to start a TikTok account dedicated to
+                    HTML and post daily HTML dance videos. It's the kind of page that
+                    makes you want to start a LinkedIn account dedicated to HTML and
+                    connect with other HTML professionals.
+                </p>
+            </blockquote>
+            <p>—
+                <cite>Just Fucking Use HTML</cite>
+            </p>
+        </section>
         <p>
-          I can do backend and frontend, though my experience is more on the
-          frontend side. In the mist of vibe-coding, I find much interest in
-          cybersecurity, though if you want to build AI agent, I also can do it
-          (sigh...)
+            Inspired by this
+            <a href="https://motherfuckingwebsite.com/" target="_blank">website</a>
         </p>
-
-        <p>
-          This is
-          <a
-            href="https://docs.google.com/document/d/1vRjmfgE7AmzWeq1h8f1DB_lKksqt9C2c/edit?usp=sharing&ouid=112576111139548727152&rtpof=true&sd=true"
-            target="_blank"
-            rel="noreferrer noopener"
-            >my resume</a
-          >
-        </p>
-
-        <h2>Work related projects</h2>
-
-        <div class="projects">
-          <div>
-            <a
-              href="projects/ROAD_website.html"
-              target="_blank"
-              referrerpolicy="no-referrer"
-              rel="noopener noreferrer"
-              >ROAD Education</a
-            >
-            - Profesisonal website I've done for an education startup
-          </div>
-
-          <div>
-            <a
-              href="projects/Quang_cao_day.html"
-              target="_blank"
-              referrerpolicy="no-referrer"
-              rel="noopener noreferrer"
-            >
-              Quang Cao Day</a
-            >
-            - AI ads generator
-          </div>
-
-          <div>
-            <a
-              href="projects/Nu_gioi_chuong.html"
-              target="_blank"
-              referrerpolicy="no-referrer"
-              rel="noopener noreferrer"
-            >
-              Nu Gioi Chuong</a
-            >
-            - Implement IIIF standard to deliver images
-          </div>
-        </div>
-
-        <h2>Fun related projects</h2>
-
-        <div class="projects">
-          <div>
-            <a
-              href="https://github.com/RichardHoa/hack-me-frontend"
-              target="_blank"
-              referrerpolicy="no-referrer"
-              rel="noopener noreferrer"
-              >Hack-me
-            </a>
-            - frontend built in Svelte, backend in Go
-          </div>
-          <div>
-            <a
-              href="https://github.com/RichardHoa/vanilla-js"
-              target="_blank"
-              referrerpolicy="no-referrer"
-              rel="noopener noreferrer"
-              >SPA from scratch</a
-            >
-            - my effort to understand SPA
-          </div>
-
-          <div>
-            <a
-              href="https://github.com/RichardHoa/Network-Latency-Visualizer"
-              target="_blank"
-              referrerpolicy="no-referrer"
-              rel="noopener noreferrer"
-              >Go Network Latency Visualizer
-            </a>
-            - just to satisfy my need to do some networking stuff
-          </div>
-        </div>
-
-        <h2>Why where is no style in this website?</h2>
-        <p>
-          Because there is no need to, it's a website that's blazingly fast,
-          work on every single browser imaginable, full accessibility feature
-        </p>
-        <p>
-          This website is created to showcase my project, and it does just that,
-          and nothing else, there is no compatibility error, no Virtual DOM
-          problem, no build step, no Docker, nothing.
-        </p>
-        <p>But it works</p>
-      </section>
-
-      <section>
-        <blockquote cite="https://justfuckinghtml.com">
-          <p>
-            It's the kind of page that makes you want to weep tears of joy and
-            throw your overpriced JavaScript framework out the window. It's the
-            kind of page that makes you want to quit your job and become a
-            full-time HTML evangelist. It's the kind of page that makes you want
-            to start a cult dedicated to the worship of HTML. It's the kind of
-            page that makes you want to write a love letter to HTML and send it
-            to the HTML gods. It's the kind of page that makes you want to build
-            a shrine to HTML in your living room and invite all your friends
-            over for a candlelit HTML worship session. It's the kind of page
-            that makes you want to start a YouTube channel dedicated to HTML
-            tutorials and rants. It's the kind of page that makes you want to
-            write a book about HTML and self-publish it on Amazon. It's the kind
-            of page that makes you want to start a TikTok account dedicated to
-            HTML and post daily HTML dance videos. It's the kind of page that
-            makes you want to start a LinkedIn account dedicated to HTML and
-            connect with other HTML professionals.
-          </p>
-        </blockquote>
-        <p>— <cite>Just Fucking Use HTML</cite></p>
-      </section>
-      <p>
-        Inspired by this
-        <a href="https://motherfuckingwebsite.com/" target="_blank">website</a>
-      </p>
-      <address>
-        Written by
-        <a href="mailto:richardhoa.work@gmail.com">Richard Hoa</a>.<br />
-        District 7, Ho Chi Minh City<br />
-        Viet Nam
-      </address>
+        <address>
+            Written by
+            <a href="mailto:richardhoa.work@gmail.com">Richard Hoa</a>.<br />
+            Ho Chi Minh City<br />
+            Viet Nam
+        </address>
     </main>
-  </body>
+    <footer class="site-footer">
+        <h2 class="muted">Find me elsewhere</h2>
+        <ul>
+            <li><a href="https://www.facebook.com/thaihoa.05" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Facebook</a></li>
+            <li><a href="https://github.com/RichardHoa" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/thaihoa2291" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/thaioi1807/" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://thaihoa.substack.com/" target="_blank" referrerpolicy="no-referrer" rel="noopener noreferrer">Substack</a></li>
+        </ul>
+    </footer>
+</body>
+
 </html>

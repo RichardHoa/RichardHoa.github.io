@@ -1,0 +1,11 @@
+
+# Font downloads: the licence allows serving the web fonts, not redistributing the full packages.
+/*_Complete/
+
+.DS_Store
+
+# Original photos of the Pieces can be large and carry GPS positions; only the copies in web/ are published.
+/public/images/*/*
+!/public/images/*/web/
+
+__pycache__/

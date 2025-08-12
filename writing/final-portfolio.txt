@@ -1,0 +1,8 @@
+title: Final Portfolio
+language: English
+date: 2025-05-14
+introduction: A short story, some poems and a very angry hybrid piece, by someone who used to think poems are useless.
+search description: A creative writing portfolio by Richard Hoa: a short story, poems and a hybrid piece, in original and revised versions.
+pdf: final-portfolio.pdf
+---
+

@@ -1,0 +1,54 @@
+title: Cà mèn (Vietnamese lunchbox)
+language: English
+date: 2024-10-30
+introduction: This is a piece about the history of cà mèn, enjoy :>
+search description: A class essay on the history of cà mèn, the traditional Vietnamese lunchbox.
+details: HIS 150: Exploring the Past · Object History Assignment · 30 October 2024 · Written with two classmates
+vietnamese: cà mèn; cà mên; gà mên; cặp lồng; cạp lồng; khạp lồng; thời bao cấp;
+    hộp cơm giữ nhiệt; hộp cơm văn phòng; thương hiệu hộp cơm văn phòng hàng đầu;
+    Cà Mèn Xưa; Nhà Đồ Cổ; Chuyện Lý Thú về Cái Cà Mèn Của Người Việt Xưa;
+    Báo Sài Gòn Giải Phóng; Cán Bộ Cặp Lồng; Lược Sử Cặp Lồng ở Xứ Việt Nam
+---
+
+[photo: ca-men.webp | A stacked silver metal cà mèn with engraved sides and a carrying handle, on a shop shelf beside old rotary telephones]
+
+**Description:** A traditional Vietnamese lunchbox usually made of aluminium or stainless steel, with stacked compartments, each with a separate lid, and a handle.
+
+---
+
+Cà mèn catches our interest not just for its unique design and practical function, but also for the richness of it in history and some exciting stories it tells about Vietnamese society. From the history of an object, we can have broader insights into the people, social contexts, and economic and political environment that have gone along the way with the object. Cà mèn holds a special place in our hearts and memories, as we at least once saw our grandparents or parents using it to carry their meals back in the day. This personal connection sparked our curiosity and enthusiasm to trace back the history of cà mèn and its evolution and understand its significance in Vietnamese culture.
+
+In our search to find the cà mèn to examine, at first, we discovered that none of our families had preserved any of the cà mèn from the past. We started to look it up on the internet and luckily encountered an antique shop[1] specializing in Vietnamese vintage items. We were greeted by the shop owner who is enthusiastic about collecting and preserving old history pieces. He explained that the shop is not just a business, but also a space for collectors like him to connect and appreciate the beauty and stories embedded in these objects. During the visit, we were amazed by the variety of objects from bygone eras that were displayed in the shop. And there were at least three different varieties of the cà mèn there. We ultimately chose the three-tiered, stackable cà mèn, as many of the modern lunchboxes resemble this particular one and we all shared a childhood memory that having this object. The other types were more commonly used during wartime.
+
+The Cà mèn is believed to have been introduced to Vietnam during the French colonial period[2] in the early 20th century, around the 1900s. That means the existence of it has spanned for approximately 100 years. During the subsidy period (thời bao cấp), a time of economic hardship and lack of resources in Vietnam, cà mèn was used widely by everyone from students to laborers - anyone who had to bring food with them when they were away from home, especially the government employees[3]. It is because of its simple yet sturdy design and low price that everyone can afford it.
+
+The name “cà mèn” is derived from the French word "gamelle". The French term "gamelle" is based on the concept of a container with different sections for food, and the Vietnamese pronunciation evolved into "Cà mèn" (also spelled "Cà mên" or "Gà mên"). [4]Another term for it, which is "cặp lồng", meaning "nested containers", is also taken from a French word's original meaning. The word later evolved into other variations like "cạp lồng" or "khạp lồng". This linguistic adaptation reflects a noticeable influence of the French language upon the daily use word during that era. In the present day, hardly you will hear those pronunciations, it is common to use terms like “hộp cơm giữ nhiệt” (thermal lunchbox) or “hộp cơm văn phòng” (office lunchbox).
+
+The lunchbox consists of several stacked containers, usually 3 or 4, each with a diameter of about 15 cm[5] and a height of 9 cm. When stacked together, the total height of the lunchbox reaches about 45 cm. Each container in the Cà mèn is circular, and there is typically a square outer frame around each circular box. It has a frame outside ensuring that all containers are aligned in a straight line when stacked, which helps prevent them from shifting or falling apart during transport. It is also equipped with a handle for easy carrying and a secure closure mechanism which helps prevent the contents from spilling out and heat exchange with the external environment. Some cà mèn even have engravings on the outside, making them look fancy and luxurious, however, that would be for higher social class. Aluminium was the material used to make the item, which gives it a unique characteristic silver color.
+
+Over time, cà mèn are gradually being replaced by lunchboxes from Korean and Japan brands[6]. These modern products are more sleeker and functional. Some outstanding features that can be mentioned are advanced heat retention technology and a completely sealed environment, which plays a crucial role in ensuring that your food stays at the desired temperature and preserving the flavors and freshness of your food.
+
+Most of the cà mèn have now probably been displayed as nostalgic items[7], or have been thrown away or sold. This shift reflects changes in consumer preferences as well as globalization trends and the influence of foreign goods on the Vietnamese market. The story of cà mèn is tied to the history of colonialism because this item (including the name) was imported and adopted from France, America, and the Soviet Union. A pattern that can be seen throughout the modern world, where cultures interact and influence each other through the exchange of goods and ideas.
+
+Cà mèn, although no longer used daily, remains an important symbol of Vietnam's past. It symbolizes a time of resilience, resourcefulness, and community spirit. While modern lunchboxes have appeared in many households, cà mèn still continues to have a special place in the hearts and memories of many Vietnamese people. It serves as a reminder of a bygone era, a testament to the enduring spirit of the country and people of Vietnam.
+
+In short, through exploring cà mèn, we have understood many things about the socio-economic context of Vietnam during the subsidy period, as well as the impact of global modernization and cultural exchange on Vietnamese society.
+
+## Notes
+
+[1] “Cà Mèn Xưa,” Nhà Đồ Cổ, accessed November 21, 2024, https://nhadoco.com/ki-vat-chien-tranh/ca-mon/ca-men-xua.html.
+[2] “Chuyện Lý Thú về Cái Cà Mèn Của Người Việt Xưa,” kienthuc.net.vn, November 7, 2020, https://kienthuc.net.vn/ta-tay/chuyen-ly-thu-ve-cai-ca-men-cua-nguoi-viet-xua-1457458.html#p-2.
+[3] Báo Sài Gòn Giải Phóng, “‘Cán Bộ Cặp Lồng,’” BÁO SÀI GÒN GIẢI PHÓNG, September 17, 2016, https://www.sggp.org.vn/can-bo-cap-long-post8561.html.
+[4] “Chuyện Lý Thú về Cái Cà Mèn Của Người Việt Xưa,” kienthuc.net.vn, November 7, 2020, https://kienthuc.net.vn/ta-tay/chuyen-ly-thu-ve-cai-ca-men-cua-nguoi-viet-xua-1457458.html#p-2.
+[5] Recorded during the visit to Nhà Đồ Cổ.
+[6] Top 7 thương hiệu hộp cơm văn phòng hàng đầu, accessed November 21, 2024, https://mytour.vn/vi/blog/bai-viet/top-7-thuong-hieu-hop-com-van-phong-hang-dau-mytourvn.html.
+[7] Hien Quach, “Lược Sử Cặp Lồng ở Xứ Việt Nam,” Lược sử cặp lồng ở xứ Việt Nam, accessed November 21, 2024, https://quachhien.blogspot.com/2011/04/luoc-su-cap-long-o-xu-viet-nam.html.
+
+## Bibliography
+
+- Báo Sài Gòn Giải Phóng. “‘Cán Bộ Cặp Lồng.’” BÁO SÀI GÒN GIẢI PHÓNG, September 17, 2016. https://www.sggp.org.vn/can-bo-cap-long-post8561.html.
+- “Chuyện Lý Thú về Cái Cà Mèn Của Người Việt Xưa.” kienthuc.net.vn, November 7, 2020. https://kienthuc.net.vn/ta-tay/chuyen-ly-thu-ve-cai-ca-men-cua-nguoi-viet-xua-1457458.html#p-2.
+- “Cà Mèn Xưa.” Nhà Đồ Cổ. Accessed November 21, 2024. https://nhadoco.com/ki-vat-chien-tranh/ca-mon/ca-men-xua.html.
+- Quach, Hien. “Lược Sử Cặp Lồng ở Xứ Việt Nam.” Lược sử cặp lồng ở xứ Việt Nam. Accessed November 21, 2024. https://quachhien.blogspot.com/2011/04/luoc-su-cap-long-o-xu-viet-nam.html.
+- Top 7 thương hiệu hộp cơm văn phòng hàng đầu. Accessed November 21, 2024. https://mytour.vn/vi/blog/bai-viet/top-7-thuong-hieu-hop-com-van-phong-hang-dau-mytourvn.html.
+- Interview with Nhà Đồ Cổ shop owner, November 1, 2024.

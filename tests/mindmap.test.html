@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Mindmap tests</title>
+    <script src="../assets/js/mindmap.js"></script>
+</head>
+
+<body>
+    <pre id="results">running</pre>
+    <script>
+        const fixture = `<map version="freeplane 1.12.15">
+<node TEXT="Overview" ID="root">
+<hook NAME="MapStyle"><map_styles><stylenode LOCALIZED_TEXT="default"><node TEXT="style junk"/></stylenode></map_styles></hook>
+<node TEXT="Course A" ID="a">
+  <richcontent TYPE="DETAILS"><html><head></head><body><p style="color:red" class="x" data-path-to-node="1">Course <b>notes</b></p></body></html></richcontent>
+  <richcontent TYPE="NOTE"><html><body><p>Extra</p></body></html></richcontent>
+  <node TEXT="Week 1" ID="a1"/>
+  <node TEXT="Secret by tags element" ID="a2"><tags><tag>Private</tag></tags><node TEXT="child of secret"/></node>
+  <node TEXT="Secret by attribute" ID="a3"><attribute NAME="private" VALUE="true"/></node>
+  <node TEXT="Secret by TAGS attr" TAGS="private" ID="a4"/>
+</node>
+<node ID="b">
+  <richcontent TYPE="NODE"><html><head></head><body><response><source>Rich <i>title</i></source></response><script>alert(1)<\/script></body></html></richcontent>
+  <richcontent TYPE="NOTE"><html><body><p onclick="evil()"><a href="javascript:alert(1)">bad</a> <a href="https://example.com" style="x">good</a></p><img src="x.png"/></body></html></richcontent>
+</node>
+</node>
+</map>`;
+
+        const failures = [];
+        let passed = 0;
+        function check(name, actual, expected) {
+            if (JSON.stringify(actual) === JSON.stringify(expected)) passed++;
+            else failures.push(`${name}: expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+        }
+        const html = (fragment) => {
+            if (!fragment) return null;
+            const div = document.createElement("div");
+            div.append(fragment.cloneNode(true));
+            return div.innerHTML;
+        };
+
+        try {
+            const root = Mindmap.parse(fixture);
+            check("root text", root.text, "Overview");
+            check("style nodes are ignored", root.children.map((c) => c.text), ["Course A", "Rich title"]);
+
+            const a = root.children[0];
+            check("private branches are dropped", a.children.map((c) => c.text), ["Week 1"]);
+            check("details and note are both kept and sanitized", html(a.note), "<p>Course <b>notes</b></p><p>Extra</p>");
+            check("plain node has no rich title", a.rich, null);
+
+            const b = root.children[1];
+            check("rich node text unwraps unknown tags and drops scripts", html(b.rich), "Rich <i>title</i>");
+            check("note keeps only safe links and drops images and handlers", html(b.note),
+                '<p>bad <a href="https://example.com" rel="noopener noreferrer" target="_blank">good</a></p>');
+            check("leaf has no children", b.children, []);
+
+            check("count counts every published node", Mindmap.count(root), 4);
+
+            const marked = (source) => {
+                const element = document.createElement("div");
+                element.innerHTML = source;
+                const before = element.textContent;
+                Mindmap.markVietnamese(element);
+                check(`marking keeps the text of "${source}"`, element.textContent, before);
+                return [...element.querySelectorAll("[lang=vi]")].map((span) => span.textContent);
+            };
+            check("Vietnamese phrases are marked whole", marked("the Ba Vàng pagoda in Việt Nam: a scandal"), ["Ba Vàng", "Việt Nam"]);
+            check("mixed sentences mark only the Vietnamese",
+                marked("Để create jobs thì VCP phải please private doanh nhân để tạo jobs"),
+                ["Để", "thì", "phải", "doanh nhân để tạo"]);
+            check("Vietnamese inside markup is marked", marked("rituals (<i>lên đồng</i>) and"), ["lên đồng"]);
+            check("other accented languages are not marked", marked("Émile Durkheim, shūkyō, Inoue Enryō, café"), []);
+
+            const entries = [];
+            const tree = document.createElement("ul");
+            tree.className = "mindmap-tree";
+            tree.append(Mindmap.renderList(root.children, entries));
+            const byText = (t) => entries.find((e) => e.searchText.startsWith(t.toLowerCase()));
+
+            check("search finds matches", Mindmap.filter(entries, "  WEEK "), 1);
+            check("match is shown", byText("Week 1").item.hidden, false);
+            check("ancestors of a match are shown and opened",
+                [byText("Course A").item.hidden, byText("Course A").details.open], [false, true]);
+            check("non-matching branches are hidden", byText("Rich title").item.hidden, true);
+            check("children of a matching branch stay visible", (Mindmap.filter(entries, "course a"), byText("Week 1").item.hidden), false);
+            check("search matches note text", Mindmap.filter(entries, "notes"), 1);
+            check("clearing search shows everything collapsed",
+                [Mindmap.filter(entries, ""), entries.every((e) => !e.item.hidden), byText("Course A").details.open],
+                [null, true, false]);
+        } catch (error) {
+            failures.push(`threw: ${error.stack}`);
+        }
+
+        document.getElementById("results").textContent =
+            failures.length ? `FAIL\n${failures.join("\n")}` : `PASS ${passed}`;
+    </script>
+</body>
+
+</html>
